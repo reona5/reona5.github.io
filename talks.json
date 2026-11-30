@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Backlog をチームの情報源とする AI チームアシスタントの権限設計と実践",
+    "date": "2026-11-28",
+    "event": "Backlog World 2026",
+    "url": "https://reona5.github.io/backlog-ai-permissions/"
+  },
+  {
+    "title": "DGX Spark に AI エージェントを常駐させて、Slack で協働する",
+    "date": "2026-10-24",
+    "event": "DevelopersIO 2026 Tokyo ミニセッション",
+    "url": "https://reona5.github.io/dgx-spark-agent/"
+  },
+  {
+    "title": "「いつ終わるのか」から設計する ── Loop Engineering入門",
+    "date": "2026-10-20",
+    "event": "Claude Codeセミナー Loop Engineering編",
+    "url": "https://reona5.github.io/claude-code-goal/"
+  }
+]
