@@ -1,0 +1,1 @@
+import{bt as e}from"./slidev/useNav-CBQpPdGw.js";import"./index-DdrqH7W1.js";function t(t){return e.themeConfig?.template===t}export{t};

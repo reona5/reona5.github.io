@@ -1,0 +1,1 @@
+import{St as e}from"./slidev/useNav-DZbVZCtL.js";import"./index-E2zAmjD9.js";function t(t){return e.themeConfig?.template===t}export{t};
